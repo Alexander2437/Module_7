@@ -8,17 +8,22 @@ namespace Module_7_App
 {
     internal class Obj
     {
-        private string name;
-        private string owner;
-        private int length;
-        private int count;
+        public int Value;
 
-        public Obj(string name, string ownerName, int objLength, int count)
+        public static Obj operator +(Obj a,  Obj b)
         {
-            this.name = name;
-            owner = ownerName;
-            length = objLength;
-            this.count = count;
+            return new Obj
+            {
+                Value = a.Value + b.Value,
+            };
+        }
+
+        public static Obj operator -(Obj a, Obj b)
+        {
+            return new Obj
+            {
+                Value = a.Value - b.Value
+            };
         }
     }
 }

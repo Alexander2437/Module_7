@@ -6,7 +6,11 @@ using System.Threading.Tasks;
 
 namespace Module_7_App
 {
-    internal class Food
+    internal class BaseClass
     {
+        public virtual void Display()
+        {
+            Console.WriteLine("Метод класса BaseClass");
+        }
     }
 }

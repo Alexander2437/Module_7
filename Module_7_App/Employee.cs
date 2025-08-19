@@ -6,10 +6,18 @@ using System.Threading.Tasks;
 
 namespace Module_7_App
 {
-    internal class Employee
+    internal class Employee : Person
     {
-        public string Name;
-        public int Age;
-        public int Salary;
+        public string Company { get; set; }
+
+        public Employee(string name, string company) : base(name)
+        {
+            Company = company;
+        }
+
+        public void PrintEmployee()
+        {
+            Console.WriteLine("Name: {0}\nCompany: {1}", Name, Company);
+        }
     }
 }
