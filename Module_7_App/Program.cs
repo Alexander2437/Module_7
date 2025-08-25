@@ -5,18 +5,11 @@ class Program
 {
     static void Main(string[] args)
     {
-        int num1 = 7;
-        int num2 = -3;
-        int num3 = 0;
+        Man<int> DarkLord = new Man<int>(123, "Tom Riddle");
+        Company<Man<int>> MagicMinistry = new Company<Man<int>>(DarkLord);
 
-        Console.WriteLine(num1.GetNegative());
-        Console.WriteLine(num1.GetPositive());
-        Console.WriteLine();
-        Console.WriteLine(num2.GetNegative());
-        Console.WriteLine(num2.GetPositive());
-        Console.WriteLine();
-        Console.WriteLine(num3.GetPositive());
-        Console.WriteLine(num3.GetNegative());
+        Console.WriteLine(MagicMinistry.CEO.Id);
+        Console.WriteLine(MagicMinistry.CEO.Name);
     }
    
 }
